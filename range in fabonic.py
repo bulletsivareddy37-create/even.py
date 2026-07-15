@@ -1,0 +1,12 @@
+x=5
+y=15
+a,b=0,1
+fc=0
+while(a<=y):
+    if(a>=x):
+        fc=fc+1
+        if(fc%2==1):
+            print(a)
+    c=(a+b)
+    a=b
+    b=c

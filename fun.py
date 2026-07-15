@@ -1,3 +1,4 @@
-c=[23,22,26,10,15,20]
-p=sorted (filter(lambda x:60<x<120,map(lambda x:int(x*9/5)+32,c)),key=lambda x:x%4)
-print(p)
+def gre(name):
+    print(f"hello {name}")
+print(gre.__name__)
+gre("mahi")
